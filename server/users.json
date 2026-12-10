@@ -1,0 +1,12 @@
+{
+  "alice": {
+    "pwd": "$2b$12$0QHJTLhyTN662VxDqa0nreZiJQGruWpjU5DALdGy8dHVmM5K4hGY.",
+    "role": "user",
+    "totp_secret": "ECRVLXMXVWXWNSU2OACLCK4B7WALOLCI"
+  },
+  "admin": {
+    "pwd": "$2b$12$Gu5k6BmJEEclxdnqt4Kz9eR1Yw7ixP9tf1rGgYG1Jw99dN5trUnU2",
+    "role": "admin",
+    "totp_secret": null
+  }
+}

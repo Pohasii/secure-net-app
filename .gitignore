@@ -1,0 +1,12 @@
+# секрети/ключі — не комітити
+server/certs/
+*.pem
+*.key
+*.crt
+*.csr
+*.srl
+# логи та кеш
+server/logs/*.jsonl
+__pycache__/
+*.pyc
+.venv/
